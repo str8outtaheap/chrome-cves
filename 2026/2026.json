@@ -1,5 +1,6848 @@
 [
   {
+    "id": "CVE-2026-153134",
+    "issues": [
+      "589368929"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Use after free in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/dc8b9ca86b686209fceb93b71635a8e59003d038"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/366795"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153207",
+    "issues": [
+      "590811404"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Use after free in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/e4775a0d00343d02d32daecd45e1eb683224214b"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/365175"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153241",
+    "issues": [
+      "592333142"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Buffer overflow in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/77fafc8e9fd4310b4d50d17a73335bdcbd28dc3a"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/368015"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153227",
+    "issues": [
+      "587337006"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Expired pointer dereference in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/c6da3961d255e19094bfbc6158c1de8b95e8c187"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/362835"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153324",
+    "issues": [
+      "591192563"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Type confusion in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/64df0482bfcdd0db3a5fe19cb676462e3709dc55"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/367278"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153226",
+    "issues": [
+      "588864303"
+    ],
+    "components": [
+      "Dawn"
+    ],
+    "impacts": [
+      "Buffer overflow in Dawn"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/ca89d0558f807a2461b6c956fc68e6ba8ed3c90b"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/365275"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153268",
+    "issues": [
+      "589666177"
+    ],
+    "components": [
+      "Network"
+    ],
+    "impacts": [
+      "Use after free in Network"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/37c70c8dcde5b39c0e9515ff13f19e8b08ee2002"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8858318"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153270",
+    "issues": [
+      "589666181"
+    ],
+    "components": [
+      "SVG"
+    ],
+    "impacts": [
+      "Use after free in SVG"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d9339ed0d5d83f986bb65e70cf2ebf6952890260"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8853265"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153124",
+    "issues": [
+      "589800521"
+    ],
+    "components": [
+      "Layout"
+    ],
+    "impacts": [
+      "Use after free in Layout"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f7932312287371d875116275740fe872b82a395c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8856386"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153315",
+    "issues": [
+      "589815785"
+    ],
+    "components": [
+      "Paint"
+    ],
+    "impacts": [
+      "Use after free in Paint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f817c8449ee5e2e2d996e53ef0a162cfe5badb44"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8858283"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153260",
+    "issues": [
+      "589891956"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Use after free in Core"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/12f5e29455a6bb1bc38461fe875c3e7cecbc2215"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896725"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153100",
+    "issues": [
+      "590071824"
+    ],
+    "components": [
+      "BFCache"
+    ],
+    "impacts": [
+      "Use after free in BFCache"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/604cada33e090317a09d4cf35e50d5ed73b412bb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8854290"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153102",
+    "issues": [
+      "590071827"
+    ],
+    "components": [
+      "Contextual Tasks"
+    ],
+    "impacts": [
+      "Use after free in Contextual Tasks"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6d553ad5473009f0708b91df382962af00b9147a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8879063"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153115",
+    "issues": [
+      "590077497"
+    ],
+    "components": [
+      "Views"
+    ],
+    "impacts": [
+      "Use after free in Views"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f1c76613ec0ff70d22151d43e9381d5212ae27d4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896948"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153117",
+    "issues": [
+      "590077500"
+    ],
+    "components": [
+      "WebAppInstalls"
+    ],
+    "impacts": [
+      "Use after free in WebAppInstalls"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e1e4f1f13f11703145f19509cf35c5c1078dfb53"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8862186"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153119",
+    "issues": [
+      "590077502"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Use after free in Navigation"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d92260059e1877e574017809376e644a89cfb09f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8897823"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153280",
+    "issues": [
+      "590106539"
+    ],
+    "components": [
+      "BFCache"
+    ],
+    "impacts": [
+      "Use after free in BFCache"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/94fd699c7ec143815797f63c0187ff6f64b4cb3b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8866582"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153281",
+    "issues": [
+      "590106540"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Use after free in Navigation"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1b2a0b68b2b9664ca0f8a15bdf71d35864528e46"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8835247"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153284",
+    "issues": [
+      "590106542"
+    ],
+    "components": [
+      "SiteIsolation"
+    ],
+    "impacts": [
+      "Use after free in SiteIsolation"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/94fd699c7ec143815797f63c0187ff6f64b4cb3b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8866582"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153285",
+    "issues": [
+      "590106544"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Use after free in Navigation"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/604cada33e090317a09d4cf35e50d5ed73b412bb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8854290"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153299",
+    "issues": [
+      "590462414"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Use after free in Tint"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/723133c63a619092289b87b970c0f882c13940a1"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/364515"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153172",
+    "issues": [
+      "591253701"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Use after free in Navigation"
+    ],
+    "severities": [
+      "Critical"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/94fd699c7ec143815797f63c0187ff6f64b4cb3b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8866582"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153205",
+    "issues": [
+      "571966729"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Incorrect authorization in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/7c0bfdd41b8e3570cfce347b1a258460a7ce4701",
+      "https://chromium.googlesource.com/chromium/src/+/bba45651754e32ab7a6525d757355e4ec4bce850"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8793787",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8819915"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153196",
+    "issues": [
+      "580286718"
+    ],
+    "components": [
+      "WebUI"
+    ],
+    "impacts": [
+      "Use after free in WebUI"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/537741cfaeb7c329a1e6cbeddbce2f4492dc0454"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8882358"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153130",
+    "issues": [
+      "523691608"
+    ],
+    "components": [
+      "Paint"
+    ],
+    "impacts": [
+      "Use after free in Paint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2968e2367fde9cfe5ff3be66283d36876ef01ae3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888048"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153150",
+    "issues": [
+      "567651964"
+    ],
+    "components": [
+      "Preload"
+    ],
+    "impacts": [
+      "Use after free in Preload"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8045c08a7a8d7efc59f4c14a03875908f3d49764",
+      "https://chromium.googlesource.com/chromium/src/+/169b46f78b135a47940dbd13fd0501c2ac86bc1c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8853654",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8860852"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153173",
+    "issues": [
+      "568899783"
+    ],
+    "components": [
+      "CustomTabs"
+    ],
+    "impacts": [
+      "Use after free in CustomTabs"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a6398c827447894d48af29fddb1af3984aa808b8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8795864"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153182",
+    "issues": [
+      "573533411"
+    ],
+    "components": [
+      "XML"
+    ],
+    "impacts": [
+      "Use after free in XML"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2b913803f1f9c62be47e19f231e5c67d4a5fd8d0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8775917"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153259",
+    "issues": [
+      "573982579"
+    ],
+    "components": [
+      "SiteIsolation"
+    ],
+    "impacts": [
+      "Missing authorization in SiteIsolation"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/03d7cb3447312f635ac35b5765d1b1f5deec2135"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8844758"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153201",
+    "issues": [
+      "574410501"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Incorrect authorization in Core"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1948f1837db91a6f306c42ab804fb8961332127a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8792160"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153127",
+    "issues": [
+      "574522445"
+    ],
+    "components": [
+      "Downloads"
+    ],
+    "impacts": [
+      "Incorrect reference resolution in Downloads"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/38f17ff0eab52bd701c1dcc25f7a0517d04da508"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8897084"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153277",
+    "issues": [
+      "574795685"
+    ],
+    "components": [
+      "TrustedWebActivities"
+    ],
+    "impacts": [
+      "Incorrect authorization in TrustedWebActivities"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/23a5b430e73957253c49dba3ecdb8336533bc05a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8849031"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153109",
+    "issues": [
+      "574804521"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Use after free in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/20e69aa44948e1f9eabd623b06151c65cc7c25bd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8868686"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153269",
+    "issues": [
+      "575891843"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Use after free in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/13b112f613663163768424c19ce3dea0af25bc46",
+      "https://chromium.googlesource.com/chromium/src/+/9430b534c88742187a4d0be7ce48bdedc04945b5"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8800633",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8899183"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153231",
+    "issues": [
+      "576097083"
+    ],
+    "components": [
+      "XML"
+    ],
+    "impacts": [
+      "Type confusion in XML"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6782102ab0159b483aef561805350836d0acb889"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8775830"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153210",
+    "issues": [
+      "577332498"
+    ],
+    "components": [
+      "Canvas"
+    ],
+    "impacts": [
+      "Incorrect authorization in Canvas"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/bbf2432695c80ab7a5fbae0885039acb39260312"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8731922"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153170",
+    "issues": [
+      "578051265"
+    ],
+    "components": [
+      "Ozone"
+    ],
+    "impacts": [
+      "Use after free in Ozone"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/9048986b1d700f5b833656cc3d7256b2839e42cd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8904028"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153308",
+    "issues": [
+      "578297817"
+    ],
+    "components": [
+      "ThreadPool"
+    ],
+    "impacts": [
+      "Buffer overflow in ThreadPool"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/177d52a31fac1a449dc9a133243f2bc526dea659"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901364"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153311",
+    "issues": [
+      "578678239"
+    ],
+    "components": [
+      "Paint"
+    ],
+    "impacts": [
+      "Information leak in Paint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f207b6aff04553429fb64b38276169d199bdfaae"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8719134"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153250",
+    "issues": [
+      "579285865"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2a61311230385c88878c676adba11987285fd0d5"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901664"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153317",
+    "issues": [
+      "580510188"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Uninitialized resource in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/a41398cce7bfeecf1534d52d5255b220f5c8a00c"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1430719"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153143",
+    "issues": [
+      "580843121"
+    ],
+    "components": [
+      "WebGL"
+    ],
+    "impacts": [
+      "Use after free in WebGL"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8a9a56b5af2843a955af439e6f8ee4294fbd07d0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902589"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153136",
+    "issues": [
+      "580866659"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Uninitialized resource in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/5a1e22c4887597b161802b62ed790465375fb725"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1446258"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153305",
+    "issues": [
+      "580868051"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Out of bounds read in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/a04a71f69f70a2d14229870038115042b360596e"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1433076"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153209",
+    "issues": [
+      "581357840"
+    ],
+    "components": [
+      "MediaCapture"
+    ],
+    "impacts": [
+      "Missing authorization in MediaCapture"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/534eed1dcad1af16cd83722403d2eab0f3fd49c6"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8802114"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153287",
+    "issues": [
+      "581368754"
+    ],
+    "components": [
+      "ServiceWorker"
+    ],
+    "impacts": [
+      "Use after free in ServiceWorker"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d45b3f26b7d9ff23fd03c88a5ff9eafa0c583998"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8880064"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153307",
+    "issues": [
+      "581885400"
+    ],
+    "components": [
+      "Paint"
+    ],
+    "impacts": [
+      "Incorrect authorization in Paint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5bda00414173b6f0dadbd42cb5a8ea212e0599a2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8921647"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153298",
+    "issues": [
+      "582925773"
+    ],
+    "components": [
+      "OptimizationGuide"
+    ],
+    "impacts": [
+      "Incorrect reference resolution in OptimizationGuide"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c5717603e730d8236dab4387c5f168f24e875c89"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8856745"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153161",
+    "issues": [
+      "582927014"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Use of released resource in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/b056f9e938879a65adad25700b24d5bd0be8a830"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1441916"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153329",
+    "issues": [
+      "583008762"
+    ],
+    "components": [
+      "FileSystem"
+    ],
+    "impacts": [
+      "Improper state validation in FileSystem"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f2e8cb80c26469a2077f810942a09e51fd2ded0c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884279"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153159",
+    "issues": [
+      "583119511"
+    ],
+    "components": [
+      "Extensions"
+    ],
+    "impacts": [
+      "Use after free in Extensions"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/cbdc76e82f81ab5b8708235f124e34d9f013fb1d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8801898"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153165",
+    "issues": [
+      "583149235"
+    ],
+    "components": [
+      "WebUI"
+    ],
+    "impacts": [
+      "Use after free in WebUI"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/537741cfaeb7c329a1e6cbeddbce2f4492dc0454"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8882358"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153110",
+    "issues": [
+      "583149616"
+    ],
+    "components": [
+      "WebUI"
+    ],
+    "impacts": [
+      "Use after free in WebUI"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/537741cfaeb7c329a1e6cbeddbce2f4492dc0454"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8882358"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153212",
+    "issues": [
+      "583757594"
+    ],
+    "components": [
+      "ServiceWorker"
+    ],
+    "impacts": [
+      "Uninitialized resource in ServiceWorker"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/22dedd0bd0d1a1732626a5141c86317330a48ad9"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8912903"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153186",
+    "issues": [
+      "583907057"
+    ],
+    "components": [
+      "Bindings"
+    ],
+    "impacts": [
+      "Race condition in Bindings"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1966696b6f8b0b84c2852b5ac222bf7ce05e89b9"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8878049"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153114",
+    "issues": [
+      "584004150"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Integer overflow in Core"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c015900464f5bee203d54681b4c97d63652feb2c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8871811"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153131",
+    "issues": [
+      "584006235"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in Core"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a5c15fb699bf9ca04ee2500ef090bd6d68557693"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883395"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153290",
+    "issues": [
+      "584071084"
+    ],
+    "components": [
+      "Dawn"
+    ],
+    "impacts": [
+      "Uninitialized resource in Dawn"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/479d05b52d3ffd2e644f446eb25dead4f7860d57"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/358415"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153258",
+    "issues": [
+      "584257394"
+    ],
+    "components": [
+      "XML"
+    ],
+    "impacts": [
+      "Free of non-heap memory in XML"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a1d8363fa687a714c30e9397017724e495be9fd4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8816933"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153154",
+    "issues": [
+      "584266380"
+    ],
+    "components": [
+      "Browser"
+    ],
+    "impacts": [
+      "Use after free in Browser"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f14df771397b13fc16ebdf8501ee1fc69e52a2eb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8830950"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153245",
+    "issues": [
+      "584271198"
+    ],
+    "components": [
+      "Omnibox"
+    ],
+    "impacts": [
+      "Use after free in Omnibox"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5c2f97ce18e4679c1adfd077e648916ec3bea7d2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8840542"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153111",
+    "issues": [
+      "584272432"
+    ],
+    "components": [
+      "FileSystem"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in FileSystem"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/691b55781e594dae1b39eade081e340f965afc22"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8950096"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153248",
+    "issues": [
+      "584278375"
+    ],
+    "components": [
+      "Animation"
+    ],
+    "impacts": [
+      "Use after free in Animation"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d0465f127fe7ca987015fc8e8055f4a85c2ea802"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8840351"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153149",
+    "issues": [
+      "584285820"
+    ],
+    "components": [
+      "Offline"
+    ],
+    "impacts": [
+      "Origin validation error in Offline"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/90faeca6884c47b552d8829d8c4af963731a42cf"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8816799"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153184",
+    "issues": [
+      "584295143"
+    ],
+    "components": [
+      "Headless"
+    ],
+    "impacts": [
+      "Incorrect authorization in Headless"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ac55f71103d5d4111d800a39c7315dd7a940ddc8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883477"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153156",
+    "issues": [
+      "584315025"
+    ],
+    "components": [
+      "Desktop"
+    ],
+    "impacts": [
+      "Improper input validation in Desktop"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b73cbd770ac0def4f3c293e6123ffe1dc5bd578b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888493"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153181",
+    "issues": [
+      "584656604"
+    ],
+    "components": [
+      "WebAppInstalls"
+    ],
+    "impacts": [
+      "Use after free in WebAppInstalls"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/53a8bfa013b1bada5f8ad296bc0f0c07a397f394"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8890763"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153319",
+    "issues": [
+      "584893933"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Missing authorization in Navigation"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/05f1078a1563c51f2ed207b9fb0dc4d6d0f67e69"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8898249"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153125",
+    "issues": [
+      "585117773"
+    ],
+    "components": [
+      "Serial"
+    ],
+    "impacts": [
+      "Use after free in Serial"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d6a8b2bc326986b725ac3544b645f4790509007e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8866204"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153302",
+    "issues": [
+      "585383377"
+    ],
+    "components": [
+      "SiteIsolation"
+    ],
+    "impacts": [
+      "Incorrect authorization in SiteIsolation"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e83c16ff7784586c6bc3ad1269493cc9e386fcb8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8903872"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153141",
+    "issues": [
+      "585383535"
+    ],
+    "components": [
+      "PDF"
+    ],
+    "impacts": [
+      "Use after free in PDF"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/19fb1c70c7f4d8b68c4633969e0f31ab1a315577"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884653"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153135",
+    "issues": [
+      "585386594"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Improper privilege management in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2b200f9447e1edad10a6d6737f8b0548f486fb7f",
+      "https://chromium.googlesource.com/chromium/src/+/2aaf64039eb330a04987b74900dd8ff9a48276ad"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8835097",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8832947"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153236",
+    "issues": [
+      "585390410"
+    ],
+    "components": [
+      "Safebrowsing"
+    ],
+    "impacts": [
+      "Use after free in Safebrowsing"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a96a56a327df1d95e44824d038264aab5944a732",
+      "https://chromium.googlesource.com/chromium/src/+/6cbc9b9a7535db3fcb0446c2f76ccd442bcdc4d0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888152",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8895224"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153192",
+    "issues": [
+      "585624822"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/ac54686f251e732c2618b0a81fca0a26d4565d23"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8864445"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153195",
+    "issues": [
+      "585624829"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/19e0ce82c70b0a6348aeb6ab71d52714e44a4c01"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8829970"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153108",
+    "issues": [
+      "585625637"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/63f1e5dd94145e5d9400706d49fbc05498449714"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8889993"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153155",
+    "issues": [
+      "586072209"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Missing authorization in Core"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/05f1078a1563c51f2ed207b9fb0dc4d6d0f67e69"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8898249"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153106",
+    "issues": [
+      "586074650"
+    ],
+    "components": [
+      "Mobile"
+    ],
+    "impacts": [
+      "Confused deputy in Mobile"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/cf922418c2f10e46f0d9c16a83426445326ecfea"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8895593"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153229",
+    "issues": [
+      "586238776"
+    ],
+    "components": [
+      "WebGL"
+    ],
+    "impacts": [
+      "Use after free in WebGL"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8a9a56b5af2843a955af439e6f8ee4294fbd07d0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902589"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153276",
+    "issues": [
+      "586987942"
+    ],
+    "components": [
+      "Dawn"
+    ],
+    "impacts": [
+      "Uninitialized resource in Dawn"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/8cdf25651c3df52312f8104e85063af8b91465a8"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/361335"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153331",
+    "issues": [
+      "587037183"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/2797457f6e1eb14496e08023b4f198ec48075a4b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8833709"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153304",
+    "issues": [
+      "587661264"
+    ],
+    "components": [
+      "CustomTabs"
+    ],
+    "impacts": [
+      "Improper input validation in CustomTabs"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8f5f6fedac1420b27447f27d62bd19dd11ea48b0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8897037"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153171",
+    "issues": [
+      "587994305"
+    ],
+    "components": [
+      "Dawn"
+    ],
+    "impacts": [
+      "Out of bounds write in Dawn"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/ce9b9ca3040b6f2f326d45d539ac1e443aaa41db",
+      "https://dawn.googlesource.com/dawn/+/e5c14141fc9b6bd82f9fc6a74dfd40bcbe989f5e",
+      "https://dawn.googlesource.com/dawn/+/795bb37423469851cb1a4ddb898fd9eef2259e3f"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/365395",
+      "https://dawn-review.googlesource.com/c/dawn/+/365396",
+      "https://dawn-review.googlesource.com/c/dawn/+/362697"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153244",
+    "issues": [
+      "588793692"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/685f4b057f47fde1b0d687a330eb8cb328238351"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8832610"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153217",
+    "issues": [
+      "588924710"
+    ],
+    "components": [
+      "DOMStorage"
+    ],
+    "impacts": [
+      "Use after free in DOMStorage"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/99b76ceb92a246aab422efa38e15d9abd1437de0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8860017"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153238",
+    "issues": [
+      "589094220"
+    ],
+    "components": [
+      "Paint"
+    ],
+    "impacts": [
+      "Use after free in Paint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/48f0408bfcaedb4ea772cdecfc3f704376a249c3",
+      "https://chromium.googlesource.com/chromium/src/+/628c2d59889b02ffb1a752776eb2b6cca5137d14"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8885149",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896914"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153272",
+    "issues": [
+      "589112215"
+    ],
+    "components": [
+      "PDF"
+    ],
+    "impacts": [
+      "Incorrect authorization in PDF"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/055faeb99226a4d6ad1bb124c003ef717d593a5a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883938"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153249",
+    "issues": [
+      "589215591"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/084ccfb290883b24bf688c977ded91570c069b66"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8891290"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153257",
+    "issues": [
+      "589215599"
+    ],
+    "components": [
+      "PDF"
+    ],
+    "impacts": [
+      "Incomplete cleanup in PDF"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c7042e6eeeab0af42b85b86f1cfdf8f33000731e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891600"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153282",
+    "issues": [
+      "589323181"
+    ],
+    "components": [
+      "Media"
+    ],
+    "impacts": [
+      "Use after free in Media"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ee991c0e78f9341b9ee29bb26eaac01faceb8639"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8874231"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153288",
+    "issues": [
+      "589323187"
+    ],
+    "components": [
+      "History"
+    ],
+    "impacts": [
+      "Improper state validation in History"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c6f20990d099f181538d7daec91b443230c11c9c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8864826"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153292",
+    "issues": [
+      "589323194"
+    ],
+    "components": [
+      "Canvas"
+    ],
+    "impacts": [
+      "Use after free in Canvas"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/419e8c8c9460fbfd57fb83054618e92dfa8944fd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8917148"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153239",
+    "issues": [
+      "589385544"
+    ],
+    "components": [
+      "Device"
+    ],
+    "impacts": [
+      "Buffer overflow in Device"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5b89d44620fa74509c4ba1e3b4a0912fd3074cdf"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8867164"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153214",
+    "issues": [
+      "589392161"
+    ],
+    "components": [
+      "Bindings"
+    ],
+    "impacts": [
+      "Incorrect authorization in Bindings"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/3032b762cd34df79b2e183c0ee318dbb3fb07d5c",
+      "https://chromium.googlesource.com/chromium/src/+/57659f8c6754b76f07db3938ce03cc158a96041d",
+      "https://chromium.googlesource.com/chromium/src/+/904a9032dd30b660c478938dcff49f3a260504b3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8868715",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8868233",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8869498"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153219",
+    "issues": [
+      "589392168"
+    ],
+    "components": [
+      "Frames"
+    ],
+    "impacts": [
+      "Use after free in Frames"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/628c2d59889b02ffb1a752776eb2b6cca5137d14"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896914"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153220",
+    "issues": [
+      "589392169"
+    ],
+    "components": [
+      "TabStrip"
+    ],
+    "impacts": [
+      "Use after free in TabStrip"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5f43a4d97c99b40fccd0e1948987d7bd8de4c1d3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8857399"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153222",
+    "issues": [
+      "589392172"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Type confusion in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2ac7e7c3371dbe18d43bfb442305435e7cead44e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8898762"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153223",
+    "issues": [
+      "589392173"
+    ],
+    "components": [
+      "PDF"
+    ],
+    "impacts": [
+      "Missing authorization in PDF"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/af6acaab76fb0c01a59a1b6563336ee4e90ce2a9"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8893406"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153301",
+    "issues": [
+      "589412816"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/5766b39b1dca617e364ed7018f60083228730007"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8887045"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153306",
+    "issues": [
+      "589555669"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Use after free in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2a777cfdf9fdb9e7ed9cdf6cda33e6f63646c90f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8869544"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153266",
+    "issues": [
+      "589666176"
+    ],
+    "components": [
+      "Turbolev"
+    ],
+    "impacts": [
+      "Type confusion in Turbolev"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b280bda3e54ee506b401232b0e874aa23267fe8c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8856115"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153176",
+    "issues": [
+      "589701327"
+    ],
+    "components": [
+      "Layout"
+    ],
+    "impacts": [
+      "Use after free in Layout"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a2f044cad5e08d856237c4fe35c581e6ff275e38"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8885467"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153118",
+    "issues": [
+      "589800509"
+    ],
+    "components": [
+      "CacheStorage"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in CacheStorage"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2979c2c3c3512c138ef45d4897d3b722bcfec887"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8880157"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153122",
+    "issues": [
+      "589800514"
+    ],
+    "components": [
+      "Scroll"
+    ],
+    "impacts": [
+      "Use after free in Scroll"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/daa727119b05504ce939bc4482f07f3779e84531"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8882068"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153113",
+    "issues": [
+      "589812277"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f916599083c14793f067b17b8f1828af3c3b0d33"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8894999"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153325",
+    "issues": [
+      "589815788"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/9725dc271884525b844a40850ebfe2a73e47a6ae"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8887055"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153326",
+    "issues": [
+      "589815792"
+    ],
+    "components": [
+      "SidePanel"
+    ],
+    "impacts": [
+      "Use after free in SidePanel"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b9ed3547e9f52759879b7bb48bae5a6b07861e3e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8892367"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153328",
+    "issues": [
+      "589815793"
+    ],
+    "components": [
+      "Omnibox"
+    ],
+    "impacts": [
+      "Use after free in Omnibox"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/537741cfaeb7c329a1e6cbeddbce2f4492dc0454"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8882358"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153137",
+    "issues": [
+      "589816930"
+    ],
+    "components": [
+      "Preload"
+    ],
+    "impacts": [
+      "Use after free in Preload"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8045c08a7a8d7efc59f4c14a03875908f3d49764"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8853654"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153203",
+    "issues": [
+      "589824263"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Use after free in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2a777cfdf9fdb9e7ed9cdf6cda33e6f63646c90f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8869544"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153204",
+    "issues": [
+      "589824264"
+    ],
+    "components": [
+      "Geometry"
+    ],
+    "impacts": [
+      "Use after free in Geometry"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5344239fc26256c5360c78b7e18a64872184ef15"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8890003"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153213",
+    "issues": [
+      "589852955"
+    ],
+    "components": [
+      "Simple"
+    ],
+    "impacts": [
+      "Improper initialization in Simple"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/86b28a5a0dea338e9c9e7e05d7f657d6f514109d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8885174"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153191",
+    "issues": [
+      "589865717"
+    ],
+    "components": [
+      "Auth"
+    ],
+    "impacts": [
+      "Use after free in Auth"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8e62c4701f982b8a1e8a4211b0ecc276af99a1bb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8857302"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153194",
+    "issues": [
+      "589865723"
+    ],
+    "components": [
+      "File"
+    ],
+    "impacts": [
+      "Use after free in File"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f6cb8d42f50e7029f69e7103db6dbf759a79c6cc"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8893408"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153262",
+    "issues": [
+      "589891964"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Incorrect authorization in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/96e248a482497dc1f4e166e61082b10e2c23830f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896896"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153264",
+    "issues": [
+      "589891966"
+    ],
+    "components": [
+      "Editing"
+    ],
+    "impacts": [
+      "Race condition in Editing"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a04cc796a847c066f5f91e14d53df428909373eb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888286"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153267",
+    "issues": [
+      "589891969"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Use of released resource in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/b056f9e938879a65adad25700b24d5bd0be8a830"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1441916"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153251",
+    "issues": [
+      "589895018"
+    ],
+    "components": [
+      "Desktop"
+    ],
+    "impacts": [
+      "Use after free in Desktop"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/0932d59b0cf7b955eaa0ea3162bcd0f799845bc2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8913189"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153255",
+    "issues": [
+      "589895021"
+    ],
+    "components": [
+      "FileSystem"
+    ],
+    "impacts": [
+      "Use after free in FileSystem"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/18fc1d5f9fe2dbe5276c9ec6fe1085a2c075a67f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8872873"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153121",
+    "issues": [
+      "589961281"
+    ],
+    "components": [
+      "WebView"
+    ],
+    "impacts": [
+      "Improper input validation in WebView"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b743646db17b4ba10cf112da04b052474ca94891"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8899287"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153228",
+    "issues": [
+      "590059309"
+    ],
+    "components": [
+      "Safebrowsing"
+    ],
+    "impacts": [
+      "Use after free in Safebrowsing"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/92aed0cd9f0eeadc9aa44c6add9d4aeb14d404fe"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8878211"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153098",
+    "issues": [
+      "590071820"
+    ],
+    "components": [
+      "Bluetooth"
+    ],
+    "impacts": [
+      "Use after free in Bluetooth"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/158a12beda4f28dafc7926b586109b898053b587"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8865188"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153103",
+    "issues": [
+      "590071828"
+    ],
+    "components": [
+      "PDF"
+    ],
+    "impacts": [
+      "Use after free in PDF"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/51eb070eea511a7e75a4eb482850d49e27458583"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884515"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153104",
+    "issues": [
+      "590071829"
+    ],
+    "components": [
+      "Parser"
+    ],
+    "impacts": [
+      "Use after free in Parser"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e38d0b7aec8aa34ea8063ee6c433eddb7670546b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8880203"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153105",
+    "issues": [
+      "590071831"
+    ],
+    "components": [
+      "Views"
+    ],
+    "impacts": [
+      "Use after free in Views"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e1cfefaf7acd4f5f9c9731f674f170f6f252e7ed"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883995"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153116",
+    "issues": [
+      "590077499"
+    ],
+    "components": [
+      "Core"
+    ],
+    "impacts": [
+      "Use after free in Core"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ce03c207753c59192976f49a91ee68b4b6042dfd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883917"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153123",
+    "issues": [
+      "590077504"
+    ],
+    "components": [
+      "WebAppInstalls"
+    ],
+    "impacts": [
+      "Use after free in WebAppInstalls"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/18882846e987202994aec4e395cca22238f8fa08"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8881609"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153279",
+    "issues": [
+      "590106538"
+    ],
+    "components": [
+      "Input"
+    ],
+    "impacts": [
+      "Use after free in Input"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d73df716f79626d2c6583d887f9f5b0d53fbc277"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8892117"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153286",
+    "issues": [
+      "590106545"
+    ],
+    "components": [
+      "Accessibility"
+    ],
+    "impacts": [
+      "Use after free in Accessibility"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/47aaba96b5528767243e8f51d3e9d7394eb760f8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8874448"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153291",
+    "issues": [
+      "590106548"
+    ],
+    "components": [
+      "PictureInPicture"
+    ],
+    "impacts": [
+      "Use after free in PictureInPicture"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/41a9ad3b0df2b87f41585a3fbb767991f575b4d0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8870624"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153309",
+    "issues": [
+      "590196189"
+    ],
+    "components": [
+      "Payments"
+    ],
+    "impacts": [
+      "UI misrepresentation in Payments"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/763a82f4cc650bf903eeac650f5c1c96d3461e02"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8881618"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153310",
+    "issues": [
+      "590196190"
+    ],
+    "components": [
+      "Cache"
+    ],
+    "impacts": [
+      "Incorrect authorization in Cache"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1c8fdeca02f83a2c5069021ba312f24cb063d4b8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8895625"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153312",
+    "issues": [
+      "590196192"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Information leak in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/46e107ae57633556b8cfb3750efdbf8c4e1c25f7",
+      "https://chromium.googlesource.com/chromium/src/+/02a709af1e7428185dbab9c8bdbcd1dcd192d936",
+      "https://chromium.googlesource.com/chromium/src/+/c103437d5fba89bbce26e4caedb7ec977f87aeeb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8867945",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8866546",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8868664"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153313",
+    "issues": [
+      "590196194"
+    ],
+    "components": [
+      "Media"
+    ],
+    "impacts": [
+      "Incorrect authorization in Media"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e42e98f332bd5c5d4825a67955dab3c5477cb213"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8885245"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153233",
+    "issues": [
+      "590196548"
+    ],
+    "components": [
+      "Canvas"
+    ],
+    "impacts": [
+      "Use after free in Canvas"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/af8d03a73995c305baa6c757fd032f665938d7ba"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896660"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153240",
+    "issues": [
+      "590196565"
+    ],
+    "components": [
+      "Simple"
+    ],
+    "impacts": [
+      "Incomplete cleanup in Simple"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5e41950444b8867ead71ba5a7852e14a2be76893"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8879065"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153112",
+    "issues": [
+      "590200884"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c82cf954b7987260f87524ae9309da9691308120"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8873925"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153183",
+    "issues": [
+      "590209766"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/61d353f2097491ed89299c67e92fe4b8a188e655"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8889423"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153278",
+    "issues": [
+      "590253993"
+    ],
+    "components": [
+      "WebCodecs"
+    ],
+    "impacts": [
+      "Use after free in WebCodecs"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/67c793e5ce684778eac53100bf0b604971ec2b12"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8865586"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153283",
+    "issues": [
+      "590253997"
+    ],
+    "components": [
+      "Autofill"
+    ],
+    "impacts": [
+      "Use after free in Autofill"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8cf0084f6c30669db757ae42e667104f39568a99"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8872395"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153221",
+    "issues": [
+      "590263081"
+    ],
+    "components": [
+      "Translate"
+    ],
+    "impacts": [
+      "Use after free in Translate"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5edbb2e1668267e542c9d7d964fab4fe2feb5ca7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902822"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153162",
+    "issues": [
+      "590263462"
+    ],
+    "components": [
+      "XML"
+    ],
+    "impacts": [
+      "Use after free in XML"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/4801d1ea6c5c202f77a349e50ab112ca57f2cb2b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884577"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153256",
+    "issues": [
+      "590269806"
+    ],
+    "components": [
+      "TabStrip"
+    ],
+    "impacts": [
+      "Use after free in TabStrip"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/29e1040b459d305b620793251df629a15b17cfb7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891685"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153230",
+    "issues": [
+      "590289210"
+    ],
+    "components": [
+      "Blink"
+    ],
+    "impacts": [
+      "Use after free in Blink"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c30559906b8016dad7302be77d040803e63c648b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8856940"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153138",
+    "issues": [
+      "590435432"
+    ],
+    "components": [
+      "Loader"
+    ],
+    "impacts": [
+      "Use after free in Loader"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/8800c5da276dc1d5656e26b93bc338ef397d6901"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888405"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153126",
+    "issues": [
+      "590484045"
+    ],
+    "components": [
+      "Downloads"
+    ],
+    "impacts": [
+      "Use after free in Downloads"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/222d8e1c8cc2bd169808c78bcbfcbdb2d74835ed"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8894082"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153128",
+    "issues": [
+      "590484050"
+    ],
+    "components": [
+      "SidePanel"
+    ],
+    "impacts": [
+      "Use after free in SidePanel"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d5bf96e338940a1852a41db28a6d0302be1ee36e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8893708"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153216",
+    "issues": [
+      "590513444"
+    ],
+    "components": [
+      "Web Authentication (Passkeys & Security Keys)"
+    ],
+    "impacts": [
+      "Use after free in Web Authentication (Passkeys & Security Keys)"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f42b57e58cf72ce93ef1832819d8ecd36c4f370f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8863690"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153318",
+    "issues": [
+      "590513447"
+    ],
+    "components": [
+      "OptimizationGuide"
+    ],
+    "impacts": [
+      "Use after free in OptimizationGuide"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/29c4d12f16d00f0b2ceff91d0ca4a4951698fce4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8877871"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153202",
+    "issues": [
+      "590760710"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/916ad1e6abad43d32784afcbce5cc8c7bc578063"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884138"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153133",
+    "issues": [
+      "590795360"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Integer overflow in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ccef545a05547db92ea916f5f89f9d97a5843311"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8878034"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153234",
+    "issues": [
+      "590961992"
+    ],
+    "components": [
+      "Video"
+    ],
+    "impacts": [
+      "Out of bounds read in Video"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/webm/libvpx/+/3187592c8f904e7b975e715843a91df5b775f986"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/webm/libvpx/+/8878156"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153193",
+    "issues": [
+      "591012090"
+    ],
+    "components": [
+      "Auth"
+    ],
+    "impacts": [
+      "Use after free in Auth"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b6d6d1af5b25169ec996465ca3652845a3a86da6"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883639"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153197",
+    "issues": [
+      "591012095"
+    ],
+    "components": [
+      "Layout"
+    ],
+    "impacts": [
+      "Use after free in Layout"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d287e5bdd04edcad850c9ce35ac181394525ca68"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8875366"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153199",
+    "issues": [
+      "591012098"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Use after free in Skia"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/885334dc951a6cbb686b78daff8e2960bcc18130"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1446737"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153200",
+    "issues": [
+      "591012099"
+    ],
+    "components": [
+      "Ruby"
+    ],
+    "impacts": [
+      "Use after free in Ruby"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a9f8642de59c35359ca3fbce59a2c5944fd86782"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8880461"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153185",
+    "issues": [
+      "591026415"
+    ],
+    "components": [
+      "Inline"
+    ],
+    "impacts": [
+      "Use after free in Inline"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/79d47f1fa93e193e498797f4f43f0cb690e4e7e9"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8873349"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153187",
+    "issues": [
+      "591079666"
+    ],
+    "components": [
+      "Inline"
+    ],
+    "impacts": [
+      "Use after free in Inline"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/468db9074fd12516b85f78ab870d263c764f01ef",
+      "https://chromium.googlesource.com/chromium/src/+/e0ee578072716980804d612aa25b5ad71ca8a0a7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884702",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886308"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153225",
+    "issues": [
+      "591180079"
+    ],
+    "components": [
+      "Media"
+    ],
+    "impacts": [
+      "Use after free in Media"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e751ebf304b12d4d1efdd325f99c47976605652c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883198"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153180",
+    "issues": [
+      "591187675"
+    ],
+    "components": [
+      "Video"
+    ],
+    "impacts": [
+      "Out of bounds read in Video"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/webm/libvpx/+/61cd13437e34b4a59a2b45e1868362ac34c99424"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/webm/libvpx/+/8869601"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153316",
+    "issues": [
+      "591240683"
+    ],
+    "components": [
+      "PageInfo"
+    ],
+    "impacts": [
+      "Use after free in PageInfo"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6548cf5797e1c705adfc9a9f9eb36f29ce4e3691"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891485"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153321",
+    "issues": [
+      "591240684"
+    ],
+    "components": [
+      "Workers"
+    ],
+    "impacts": [
+      "Use after free in Workers"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/31b1bcdea54dbbd153907dd64b0fdddd729a3c1f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8877313"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153322",
+    "issues": [
+      "591240686"
+    ],
+    "components": [
+      "Bluetooth"
+    ],
+    "impacts": [
+      "Use after free in Bluetooth"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/633d6dde073f10a7ca67ea37aba148c9923d37eb"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883716"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153323",
+    "issues": [
+      "591240690"
+    ],
+    "components": [
+      "Fieldset"
+    ],
+    "impacts": [
+      "Use after free in Fieldset"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f47429fe36516feb6890d7af86f8ce4f32d0bb82"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8887604"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153243",
+    "issues": [
+      "591244122"
+    ],
+    "components": [
+      "Permissions"
+    ],
+    "impacts": [
+      "Use after free in Permissions"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6e2979439f334acb72a0687c7ac88925bea3dd8f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8890153"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153247",
+    "issues": [
+      "591244133"
+    ],
+    "components": [
+      "Inline"
+    ],
+    "impacts": [
+      "Use after free in Inline"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/63e54c8c085818418252bab0ef3493c87d3186b1"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8870830"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153174",
+    "issues": [
+      "591253706"
+    ],
+    "components": [
+      "Inline"
+    ],
+    "impacts": [
+      "Use after free in Inline"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a995aae06732fb35c17f3684565374ecebd019d4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8872627"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153177",
+    "issues": [
+      "591253712"
+    ],
+    "components": [
+      "Input"
+    ],
+    "impacts": [
+      "Use after free in Input"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/4e655cdb4c49ba5909dd2ee450c40c663c80ad7c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8869540"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153179",
+    "issues": [
+      "591253717"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1a63e92f5cb76fe4647f2dd8f6154c530d9c6fd7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8893576"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153157",
+    "issues": [
+      "591372433"
+    ],
+    "components": [
+      "WebAudio"
+    ],
+    "impacts": [
+      "Use after free in WebAudio"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/7d90c85f1509735be59de0106098c05ef81bbaa8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884015"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153296",
+    "issues": [
+      "591378379"
+    ],
+    "components": [
+      "Navigation"
+    ],
+    "impacts": [
+      "Use after free in Navigation"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a4e391b7c439a3c910675696536975c126af9327"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8887345"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153300",
+    "issues": [
+      "591378380"
+    ],
+    "components": [
+      "AppManifest"
+    ],
+    "impacts": [
+      "Use after free in AppManifest"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c89d20515041b731225d2801a8f2e2ae59c50ef4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886345"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153303",
+    "issues": [
+      "591378381"
+    ],
+    "components": [
+      "MediaStream"
+    ],
+    "impacts": [
+      "Use after free in MediaStream"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/77b9ee8df528018f97d678fa5538849d4786a674"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8881076"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153208",
+    "issues": [
+      "591405838"
+    ],
+    "components": [
+      "Fullscreen"
+    ],
+    "impacts": [
+      "Use after free in Fullscreen"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/3b782e2d16b4734f2dd85ad969f430057ae21c88"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8893703"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153242",
+    "issues": [
+      "591409498"
+    ],
+    "components": [
+      "Layout"
+    ],
+    "impacts": [
+      "Use after free in Layout"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/fae17f7a71fe04c59317b6ebf9808733e60cac79"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8912782"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153107",
+    "issues": [
+      "591500833"
+    ],
+    "components": [
+      "ServiceWorker"
+    ],
+    "impacts": [
+      "Use after free in ServiceWorker"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/7c22a255546ff8575226e1e4d4de89882a03d67e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8910743"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153142",
+    "issues": [
+      "591529584"
+    ],
+    "components": [
+      "PDFium"
+    ],
+    "impacts": [
+      "Buffer overflow in PDFium"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://pdfium.googlesource.com/pdfium/+/2a42d28da20eafbe9d80f36a5eef12446d2e4630"
+    ],
+    "references": [
+      "https://pdfium-review.googlesource.com/c/pdfium/+/165810"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153297",
+    "issues": [
+      "591582668"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Buffer overflow in Tint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/850b97c9d258f5255290524207a6fc558559d5dd"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/367279"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153158",
+    "issues": [
+      "591583380"
+    ],
+    "components": [
+      "Media"
+    ],
+    "impacts": [
+      "Out of bounds write in Media"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/22751eb65872e363ce5808387237c52681bf8f5c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888083"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153232",
+    "issues": [
+      "591811902"
+    ],
+    "components": [
+      "Tint"
+    ],
+    "impacts": [
+      "Buffer overflow in Tint"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://dawn.googlesource.com/dawn/+/572233b5c523f6ffd9c0062029f8ebb2be2af0cb"
+    ],
+    "references": [
+      "https://dawn-review.googlesource.com/c/dawn/+/367196"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153097",
+    "issues": [
+      "591883273"
+    ],
+    "components": [
+      "UI"
+    ],
+    "impacts": [
+      "Use after free in UI"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ef2c15ac0bd0cb18f898d41fd19f1f5df4e5ad09"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8892884"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153101",
+    "issues": [
+      "591883281"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/75f1d47ffaa3fdd1d5826268903d2059b4871f05"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883912"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153151",
+    "issues": [
+      "591885440"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a32ddd0bfb42f4c74623645f0c30c34244b57df3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902504"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153175",
+    "issues": [
+      "591887565"
+    ],
+    "components": [
+      "Model"
+    ],
+    "impacts": [
+      "Use after free in Model"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/37259eeddee822c23393dd7bbea5467b63bcfd48"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8889923"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153178",
+    "issues": [
+      "591887568"
+    ],
+    "components": [
+      "ViewTransitions"
+    ],
+    "impacts": [
+      "Use after free in ViewTransitions"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c4deec65cb5cc7d2f76db9e6a7bb046ea54f65be"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8895529"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153146",
+    "issues": [
+      "591908983"
+    ],
+    "components": [
+      "ANGLE"
+    ],
+    "impacts": [
+      "Out of bounds write in ANGLE"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/7718390d2043a30784d02657ff0ceadeaf28647c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902796"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153164",
+    "issues": [
+      "591913137"
+    ],
+    "components": [
+      "Input"
+    ],
+    "impacts": [
+      "Use after free in Input"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/7fff19c3a8ee8853365ee8bab3e1f947e4f85345"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8902107"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153167",
+    "issues": [
+      "591913148"
+    ],
+    "components": [
+      "Autofill"
+    ],
+    "impacts": [
+      "Use after free in Autofill"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/22f48295693c70a7b5abe4063d8a84c4f14b27d7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888832"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153169",
+    "issues": [
+      "591913153"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b8888f676058cdd7ab4e237ca7e6bb965326ac26"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8890227"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153273",
+    "issues": [
+      "591919003"
+    ],
+    "components": [
+      "Selection"
+    ],
+    "impacts": [
+      "Use after free in Selection"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e0ee578072716980804d612aa25b5ad71ca8a0a7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886308"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153211",
+    "issues": [
+      "591927059"
+    ],
+    "components": [
+      "ViewTransitions"
+    ],
+    "impacts": [
+      "Use after free in ViewTransitions"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c3b89124d990a9d979776c692c3e5032f49b587a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8889498"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153215",
+    "issues": [
+      "591927073"
+    ],
+    "components": [
+      "Grid"
+    ],
+    "impacts": [
+      "Use after free in Grid"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/1ecf6bae23789a48dab57914a3ace1f442708e71"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886350"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153188",
+    "issues": [
+      "591937780"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d35727576d2f82ee8f2a22eccc0b192d256d98ca"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888731"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153189",
+    "issues": [
+      "591937781"
+    ],
+    "components": [
+      "CSS"
+    ],
+    "impacts": [
+      "Use after free in CSS"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2d5f025df31db8a475391a22bdaa58c8bf94092d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888659"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153190",
+    "issues": [
+      "591937782"
+    ],
+    "components": [
+      "Ruby"
+    ],
+    "impacts": [
+      "Use after free in Ruby"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/d3196b8474317d791de2bab0bf4b1b0625460f38"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8887707"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153144",
+    "issues": [
+      "591946354"
+    ],
+    "components": [
+      "Fullscreen"
+    ],
+    "impacts": [
+      "Use after free in Fullscreen"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b1bfc0c667b9679b27bca12bee1a64f259aeb38e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8888667"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153099",
+    "issues": [
+      "591950863"
+    ],
+    "components": [
+      "Ruby"
+    ],
+    "impacts": [
+      "Use after free in Ruby"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/e37924588ae8d8d4291e021372977d85df4c8ac7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886629"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153235",
+    "issues": [
+      "591965513"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6d509a19a56bfb397ff69095d99cbc7c2cab7a36"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8886610"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153152",
+    "issues": [
+      "591976578"
+    ],
+    "components": [
+      "Views"
+    ],
+    "impacts": [
+      "Use after free in Views"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/f42bfab1bb8e49db3159f58000e72783398f2b53"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891593"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153168",
+    "issues": [
+      "592157376"
+    ],
+    "components": [
+      "Grid"
+    ],
+    "impacts": [
+      "Use after free in Grid"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/4c4246662b758b2d54a7473efd29c8ef179f6346"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8883169"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153274",
+    "issues": [
+      "592265120"
+    ],
+    "components": [
+      "Input"
+    ],
+    "impacts": [
+      "Use after free in Input"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/4801122fe3c1a75e26b97b8ca333fd1cdbb6c99d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8890037"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153289",
+    "issues": [
+      "592265138"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/154c344c9082428d2619dac18856c1b41eafb93c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8892974"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153147",
+    "issues": [
+      "592434809"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/06bca4a4ab04bc674045feee553edcafd4798bb1"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8896805"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153096",
+    "issues": [
+      "592453632"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/15a524cbb8535c5fd97dc9de339134aa17da7f78"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8890172"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153129",
+    "issues": [
+      "592533078"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/5cb7df043accd649a19dcc4a4d0cbd23dd2cadc1"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8891459"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153265",
+    "issues": [
+      "592581501"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/0fd8aa5a7de1afe1e1a6b77df579d9a55bd05b96"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8899713"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153198",
+    "issues": [
+      "592597760"
+    ],
+    "components": [
+      "Messaging"
+    ],
+    "impacts": [
+      "Use after free in Messaging"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/9661ecb88c9b222c77e355a919c522a99217bcc1"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896165"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153314",
+    "issues": [
+      "592700902"
+    ],
+    "components": [
+      "MediaCapture"
+    ],
+    "impacts": [
+      "Use after free in MediaCapture"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/feabb586b414c9a435b326f93f3c739c7ef41a40"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8895551"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153320",
+    "issues": [
+      "592731119"
+    ],
+    "components": [
+      "Layout"
+    ],
+    "impacts": [
+      "Use after free in Layout"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/980b8c41672017259bc1e962cf1ecf07cff185f0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8887050"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153327",
+    "issues": [
+      "592798710"
+    ],
+    "components": [
+      "WebCodecs"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in WebCodecs"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ed1329bff795bebe26246c647125b5971b3c20f3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901516"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153275",
+    "issues": [
+      "593057701"
+    ],
+    "components": [
+      "Editing"
+    ],
+    "impacts": [
+      "Use after free in Editing"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/21a936d8ed5750480d8be4243a965676e727389b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8903404"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153132",
+    "issues": [
+      "593140830"
+    ],
+    "components": [
+      "MediaStream"
+    ],
+    "impacts": [
+      "Use after free in MediaStream"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/aac1c1da5e5249f3b439933e866cc49b390652d2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8900612"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153252",
+    "issues": [
+      "593141610"
+    ],
+    "components": [
+      "Editing"
+    ],
+    "impacts": [
+      "Use after free in Editing"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/dda0579774cf8c11a5a8798b68301a7c92a6c51b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8905134"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153139",
+    "issues": [
+      "593151081"
+    ],
+    "components": [
+      "SVG"
+    ],
+    "impacts": [
+      "Use after free in SVG"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/b99edf468dfdfcf847e6b1c2942a064b89478e1c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8906030"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153145",
+    "issues": [
+      "593151090"
+    ],
+    "components": [
+      "Canvas"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in Canvas"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/ed1329bff795bebe26246c647125b5971b3c20f3"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901516"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153148",
+    "issues": [
+      "593211514"
+    ],
+    "components": [
+      "DOM"
+    ],
+    "impacts": [
+      "Use after free in DOM"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/3d6e67b2748e8c7a8055aa7478fd48acbd232123"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901088"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153120",
+    "issues": [
+      "594121280"
+    ],
+    "components": [
+      "Downloads"
+    ],
+    "impacts": [
+      "Use after free in Downloads"
+    ],
+    "severities": [
+      "High"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/9506f84bd2567b449a0c9d7a5fb09c47f6966fa9"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8918725"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153253",
+    "issues": [
+      "592453996"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/bea67dfc76a6128694033b4b34335c24bbe16cd2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8880925"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153246",
+    "issues": [
+      "562398047"
+    ],
+    "components": [
+      "Sandbox"
+    ],
+    "impacts": [
+      "Privilege elevation in Sandbox"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/5be6f5e84cb9f0eafc9dc750b03b725de4cd52ae"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8896283"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153271",
+    "issues": [
+      "579214222"
+    ],
+    "components": [
+      "Sessions"
+    ],
+    "impacts": [
+      "Use after free in Sessions"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6045ca7ac2e2cc05495d5688821a6413e09bf74d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8905561"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153254",
+    "issues": [
+      "574520172"
+    ],
+    "components": [
+      "Downloads"
+    ],
+    "impacts": [
+      "Origin validation error in Downloads"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/06216cc9ac27f14a1c31d736678b25eca44bdbd7",
+      "https://chromium.googlesource.com/chromium/src/+/fa0fc0cb942863395d2a9b3ed6dbb00c68532ec4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891211",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8905345"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153224",
+    "issues": [
+      "585341230"
+    ],
+    "components": [
+      "Turbolev"
+    ],
+    "impacts": [
+      "Race condition in Turbolev"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/c312c8b8be7ea5280126706689a75c38323b70d8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8873171"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153293",
+    "issues": [
+      "586382780"
+    ],
+    "components": [
+      "GuestView"
+    ],
+    "impacts": [
+      "Incomplete cleanup in GuestView"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/c7042e6eeeab0af42b85b86f1cfdf8f33000731e"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8891600"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153160",
+    "issues": [
+      "587060387"
+    ],
+    "components": [
+      "Skia"
+    ],
+    "impacts": [
+      "Uninitialized resource in Skia"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://skia.googlesource.com/skia/+/a04a71f69f70a2d14229870038115042b360596e"
+    ],
+    "references": [
+      "https://skia-review.googlesource.com/c/skia/+/1433076"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153261",
+    "issues": [
+      "589005172"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/0276fdb4f3a26bc713633c3618920b2efa86877c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8874946"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153237",
+    "issues": [
+      "590863690"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in V8"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/bea67dfc76a6128694033b4b34335c24bbe16cd2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8880925"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153163",
+    "issues": [
+      "590962346"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/c243dda57c58223b943a98c0c13dee6323a1c383"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8880901"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153295",
+    "issues": [
+      "591991751"
+    ],
+    "components": [
+      "V8"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "severities": [
+      "Medium"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/2141ae7375a223e04167890b7b88fdd214ebc94f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8899770"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153330",
+    "issues": [
+      "575312381"
+    ],
+    "components": [
+      "Autofill"
+    ],
+    "impacts": [
+      "UI misrepresentation in Autofill"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/a9be2a057906640adc153a0f9cbe36b5a9ea4857"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8836633"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153206",
+    "issues": [
+      "580389132"
+    ],
+    "components": [
+      "FileSystem"
+    ],
+    "impacts": [
+      "Incorrect authorization in FileSystem"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/cdc0603dae0d43157ec5ebf4996108b0dfcaadcd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8870171"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153263",
+    "issues": [
+      "582744956"
+    ],
+    "components": [
+      "Desktop"
+    ],
+    "impacts": [
+      "Incorrect reference resolution in Desktop"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/36b80cfcea1a277f58d17d56140243abf8a50686"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8884377"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153140",
+    "issues": [
+      "583104622"
+    ],
+    "components": [
+      "Safebrowsing"
+    ],
+    "impacts": [
+      "Use after free in Safebrowsing"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/92aed0cd9f0eeadc9aa44c6add9d4aeb14d404fe"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8878211"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153218",
+    "issues": [
+      "584147751"
+    ],
+    "components": [
+      "WebSQL"
+    ],
+    "impacts": [
+      "Non-equivalent data transformation in WebSQL"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/718c50e41bda8fb6f60201b5a2cd64f2039f6079"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8901864"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153166",
+    "issues": [
+      "585751738"
+    ],
+    "components": [
+      "CacheStorage"
+    ],
+    "impacts": [
+      "Out of bounds read in CacheStorage"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/2979c2c3c3512c138ef45d4897d3b722bcfec887"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8880157"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-153153",
+    "issues": [
+      "585798277"
+    ],
+    "components": [
+      "Sessions"
+    ],
+    "impacts": [
+      "Use after free in Sessions"
+    ],
+    "severities": [
+      "Low"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/src/+/6045ca7ac2e2cc05495d5688821a6413e09bf74d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8905561"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 159.0.8154.107/.108 - 2026-12-15",
+        "date": "2026-12-15",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-147933",
     "issues": [
       "569367111"
